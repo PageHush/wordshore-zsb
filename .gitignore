@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.lnk
+deed-token.txt
+wordshore-public.tar.gz
+deed-deployment.json
+.edge-*

@@ -1,0 +1,1461 @@
+{
+  "_note": "人工校订项，按官方词表显示形式索引。仅用于修正源词典中的专业义项、缩写义项或缺失项；未列出的词条仍保留开放词典校验后的释义。",
+  "senses": {
+    "would": [
+      [
+        "aux.",
+        "将会；愿意；总是；过去常常（用于虚拟语气）"
+      ]
+    ],
+    "Mr/Mrs/Ms": [
+      [
+        "n.",
+        "先生 / 夫人 / 女士"
+      ]
+    ],
+    "where": [
+      [
+        "adv.",
+        "在哪里；到哪里"
+      ],
+      [
+        "conj.",
+        "在……的地方"
+      ]
+    ],
+    "research": [
+      [
+        "n.",
+        "研究；调查"
+      ],
+      [
+        "v.",
+        "研究；调查"
+      ]
+    ],
+    "subject": [
+      [
+        "n.",
+        "主题；科目；主语"
+      ],
+      [
+        "adj.",
+        "易受……影响的；受……支配的"
+      ],
+      [
+        "v.",
+        "使经受；使遭受"
+      ]
+    ],
+    "programme": [
+      [
+        "n.",
+        "节目；计划；程序"
+      ],
+      [
+        "v.",
+        "计划；编程"
+      ]
+    ],
+    "guy": [
+      [
+        "n.",
+        "家伙；人；小伙子"
+      ]
+    ],
+    "according": [
+      [
+        "prep.",
+        "根据；按照（常用于 according to）"
+      ]
+    ],
+    "used": [
+      [
+        "adj.",
+        "用过的；二手的"
+      ],
+      [
+        "adj.",
+        "习惯于（be used to）"
+      ]
+    ],
+    "colour": [
+      [
+        "n.",
+        "颜色；色彩"
+      ],
+      [
+        "v.",
+        "给……着色；影响"
+      ]
+    ],
+    "organisation": [
+      [
+        "n.",
+        "组织；机构；安排"
+      ]
+    ],
+    "resource": [
+      [
+        "n.",
+        "资源；财力；资料"
+      ]
+    ],
+    "television/TV": [
+      [
+        "n.",
+        "电视；电视机"
+      ]
+    ],
+    "client": [
+      [
+        "n.",
+        "客户；委托人"
+      ]
+    ],
+    "sector": [
+      [
+        "n.",
+        "部门；行业；扇形"
+      ]
+    ],
+    "weapon": [
+      [
+        "n.",
+        "武器；兵器"
+      ]
+    ],
+    "text": [
+      [
+        "n.",
+        "文本；课文；正文"
+      ],
+      [
+        "v.",
+        "发短信"
+      ]
+    ],
+    "context": [
+      [
+        "n.",
+        "上下文；语境；背景"
+      ]
+    ],
+    "recognise": [
+      [
+        "v.",
+        "认出；辨认；承认；认可"
+      ]
+    ],
+    "estate": [
+      [
+        "n.",
+        "房地产；庄园；财产"
+      ]
+    ],
+    "victory": [
+      [
+        "n.",
+        "胜利；成功"
+      ]
+    ],
+    "grab": [
+      [
+        "v.",
+        "抓住；抢夺；利用（机会）"
+      ],
+      [
+        "n.",
+        "抓取；抢夺"
+      ]
+    ],
+    "asset": [
+      [
+        "n.",
+        "资产；财富；有用的东西"
+      ]
+    ],
+    "bedroom": [
+      [
+        "n.",
+        "卧室"
+      ]
+    ],
+    "boost": [
+      [
+        "v.",
+        "提高；促进；增强"
+      ],
+      [
+        "n.",
+        "推动；提升"
+      ]
+    ],
+    "lobby": [
+      [
+        "n.",
+        "大厅；休息室；游说团体"
+      ],
+      [
+        "v.",
+        "游说"
+      ]
+    ],
+    "website": [
+      [
+        "n.",
+        "网站"
+      ]
+    ],
+    "blog": [
+      [
+        "n.",
+        "博客；网络日志"
+      ],
+      [
+        "v.",
+        "写博客"
+      ]
+    ],
+    "email": [
+      [
+        "n.",
+        "电子邮件"
+      ],
+      [
+        "v.",
+        "发电子邮件"
+      ]
+    ],
+    "password": [
+      [
+        "n.",
+        "密码；口令"
+      ]
+    ],
+    "internship": [
+      [
+        "n.",
+        "实习；实习期"
+      ]
+    ],
+    "hotdog": [
+      [
+        "n.",
+        "热狗"
+      ]
+    ],
+    "clone": [
+      [
+        "n.",
+        "克隆；复制品"
+      ],
+      [
+        "v.",
+        "克隆；复制"
+      ]
+    ],
+    "gender": [
+      [
+        "n.",
+        "性别"
+      ]
+    ],
+    "grandchild/grandson/granddaughter": [
+      [
+        "n.",
+        "孙子；孙女；外孙；外孙女"
+      ]
+    ],
+    "grandparent/grandfather/granddad/grandpa/grandmother/grandma": [
+      [
+        "n.",
+        "祖父母；外祖父母；（外）祖父；（外）祖母"
+      ]
+    ],
+    "salesman/saleswoman/salesperson": [
+      [
+        "n.",
+        "销售员；推销员；售货员"
+      ]
+    ],
+    "o’clock": [
+      [
+        "adv.",
+        "……点钟"
+      ]
+    ],
+    "a.m.": [
+      [
+        "adv.",
+        "上午；午前"
+      ]
+    ],
+    "p.m.": [
+      [
+        "adv.",
+        "下午；午后"
+      ]
+    ],
+    "AI/artificial intelligence": [
+      [
+        "n.",
+        "人工智能"
+      ]
+    ],
+    "IT/information technology": [
+      [
+        "n.",
+        "信息技术"
+      ]
+    ],
+    "IOT/Internet of things": [
+      [
+        "n.",
+        "物联网"
+      ]
+    ],
+    "PE/physical education": [
+      [
+        "n.",
+        "体育（课）"
+      ]
+    ],
+    "ATM/Automatic Teller Machine": [
+      [
+        "n.",
+        "自动取款机；自动柜员机"
+      ]
+    ],
+    "E-hailing": [
+      [
+        "n.",
+        "网约车；网络叫车"
+      ]
+    ],
+    "make-up": [
+      [
+        "n.",
+        "化妆品；构成；补考"
+      ]
+    ],
+    "T-shirt": [
+      [
+        "n.",
+        "T 恤衫；短袖衫"
+      ]
+    ],
+    "Wi-Fi": [
+      [
+        "n.",
+        "无线局域网；Wi-Fi"
+      ]
+    ],
+    "high-tech": [
+      [
+        "adj.",
+        "高科技的"
+      ],
+      [
+        "n.",
+        "高科技"
+      ]
+    ],
+    "well-known": [
+      [
+        "adj.",
+        "众所周知的；有名的"
+      ]
+    ],
+    "co-worker": [
+      [
+        "n.",
+        "同事；合作者"
+      ]
+    ],
+    "hip-hop": [
+      [
+        "n.",
+        "嘻哈音乐；街舞文化"
+      ]
+    ],
+    "snowboarding": [
+      [
+        "n.",
+        "单板滑雪"
+      ]
+    ],
+    "flowchart": [
+      [
+        "n.",
+        "流程图"
+      ]
+    ],
+    "Confucius": [
+      [
+        "n.",
+        "孔子（中国古代思想家、教育家）"
+      ]
+    ],
+    "Confucianism": [
+      [
+        "n.",
+        "儒家思想；孔子学说"
+      ]
+    ],
+    "with": [
+      [
+        "prep.",
+        "和……一起；具有；用；随着"
+      ],
+      [
+        "adv.",
+        "一起；同时"
+      ]
+    ],
+    "have/has": [
+      [
+        "v.",
+        "有；拥有；吃；进行；经历"
+      ],
+      [
+        "aux.",
+        "已经（用于构成完成时）"
+      ]
+    ],
+    "be (am, is, are)": [
+      [
+        "v.",
+        "是；存在；成为"
+      ],
+      [
+        "aux.",
+        "正在（构成进行时）；被（构成被动语态）"
+      ]
+    ],
+    "do/does": [
+      [
+        "v.",
+        "做；干；完成；进行"
+      ],
+      [
+        "aux.",
+        "用于构成疑问句和否定句"
+      ]
+    ],
+    "can": [
+      [
+        "aux.",
+        "能；会；可以"
+      ],
+      [
+        "n.",
+        "罐头；金属罐"
+      ]
+    ],
+    "will": [
+      [
+        "aux.",
+        "将；会；愿意"
+      ],
+      [
+        "n.",
+        "意志；决心；遗嘱"
+      ]
+    ],
+    "it": [
+      [
+        "pron.",
+        "它；这；那"
+      ]
+    ],
+    "that": [
+      [
+        "pron.",
+        "那；那个"
+      ],
+      [
+        "conj.",
+        "引导从句"
+      ],
+      [
+        "adv.",
+        "那么；那样"
+      ]
+    ],
+    "to": [
+      [
+        "prep.",
+        "向；到；对于；离"
+      ],
+      [
+        "part.",
+        "动词不定式符号（如 to learn）"
+      ]
+    ],
+    "of": [
+      [
+        "prep.",
+        "……的；属于；关于；由……制成"
+      ]
+    ],
+    "as": [
+      [
+        "conj.",
+        "当……时；因为；按照"
+      ],
+      [
+        "prep.",
+        "作为；像"
+      ],
+      [
+        "adv.",
+        "同样地"
+      ]
+    ],
+    "for": [
+      [
+        "prep.",
+        "为了；给；因为；持续（一段时间）"
+      ],
+      [
+        "conj.",
+        "因为"
+      ]
+    ],
+    "in": [
+      [
+        "prep.",
+        "在……里；在……期间；用（某种方式）"
+      ],
+      [
+        "adv.",
+        "进入；在里面"
+      ]
+    ],
+    "on": [
+      [
+        "prep.",
+        "在……上；关于；在（某日）"
+      ],
+      [
+        "adv.",
+        "继续；穿着；开着"
+      ]
+    ],
+    "PC/personal computer": [
+      [
+        "n.",
+        "个人电脑；个人计算机"
+      ]
+    ],
+    "lead": [
+      [
+        "v.",
+        "领导；带领；导致；通向"
+      ],
+      [
+        "n.",
+        "领先地位；榜样"
+      ]
+    ],
+    "anyhow": [
+      [
+        "adv.",
+        "无论如何；不管怎样；随便地"
+      ]
+    ],
+    "behaviour": [
+      [
+        "n.",
+        "行为；举止；表现"
+      ]
+    ],
+    "besides": [
+      [
+        "prep.",
+        "除……之外（还）"
+      ],
+      [
+        "adv.",
+        "而且；此外"
+      ]
+    ],
+    "bite": [
+      [
+        "v.",
+        "咬；叮；咬伤"
+      ],
+      [
+        "n.",
+        "一口；咬痕"
+      ]
+    ],
+    "bleed": [
+      [
+        "v.",
+        "流血；出血"
+      ]
+    ],
+    "could": [
+      [
+        "aux.",
+        "能；会（can 的过去式）；可以（表示委婉请求）"
+      ]
+    ],
+    "forgive": [
+      [
+        "v.",
+        "原谅；宽恕"
+      ]
+    ],
+    "sink": [
+      [
+        "v.",
+        "下沉；沉没"
+      ],
+      [
+        "n.",
+        "水槽；洗涤池"
+      ]
+    ],
+    "weep": [
+      [
+        "v.",
+        "哭泣；流泪"
+      ]
+    ],
+    "arise": [
+      [
+        "v.",
+        "出现；发生；由……引起"
+      ]
+    ]
+  },
+  "phonetic": {
+    "Mr/Mrs/Ms": "ˈmɪstə(r)",
+    "AI/artificial intelligence": "ˌeɪ ˈaɪ",
+    "IT/information technology": "ˌaɪ ˈtiː",
+    "IOT/Internet of things": "ˌaɪ əʊ ˈtiː",
+    "PE/physical education": "ˌpiː ˈiː",
+    "ATM/Automatic Teller Machine": "ˌeɪ tiː ˈem",
+    "a.m.": "ˌeɪ ˈem",
+    "p.m.": "ˌpiː ˈem",
+    "E-hailing": "ˈiː heɪlɪŋ",
+    "make-up": "ˈmeɪk ʌp",
+    "T-shirt": "ˈtiː ʃɜːt",
+    "Wi-Fi": "ˈwaɪ faɪ",
+    "high-tech": "ˌhaɪ ˈtek",
+    "well-known": "ˌwel ˈnəʊn",
+    "co-worker": "ˈkəʊ wɜːkə(r)",
+    "email": "ˈiːmeɪl",
+    "be (am, is, are)": "biː",
+    "he": "hiː",
+    "she": "ʃiː",
+    "we": "wiː",
+    "me": "miː",
+    "it": "ɪt",
+    "of": "əv",
+    "and": "ænd",
+    "as": "æz",
+    "with": "wɪð",
+    "would": "wʊd",
+    "can": "kæn",
+    "have/has": "hæv",
+    "to": "tuː",
+    "for": "fɔː(r)",
+    "what": "wɒt",
+    "where": "weə(r)",
+    "there": "ðeə(r)",
+    "their": "ðeə(r)",
+    "they": "ðeɪ",
+    "say": "seɪ",
+    "by": "baɪ",
+    "this": "ðɪs",
+    "at": "æt",
+    "but": "bʌt",
+    "from": "frɒm",
+    "which": "wɪtʃ",
+    "or": "ɔː(r)",
+    "will": "wɪl",
+    "go": "ɡəʊ",
+    "who": "huː",
+    "a/an": "ə",
+    "the": "ðə",
+    "I": "aɪ",
+    "you": "juː",
+    "not": "nɒt",
+    "on": "ɒn",
+    "that": "ðæt",
+    "do/does": "duː",
+    "PC/personal computer": "ˌpiː ˈsiː",
+    "BC": "ˌbiː ˈsiː",
+    "blog": "blɒɡ",
+    "hotdog": "ˈhɒtdɒɡ",
+    "sunglasses": "ˈsʌnɡlɑːsɪz",
+    "website": "ˈwebsaɪt",
+    "television/TV": "ˈtelɪvɪʒn",
+    "café": "ˈkæfeɪ",
+    "read": "riːd",
+    "lead": "liːd",
+    "produce": "prəˈdjuːs",
+    "refuse": "rɪˈfjuːz",
+    "permit": "pəˈmɪt",
+    "increase": "ɪnˈkriːs",
+    "graduate": "ˈɡrædʒueɪt",
+    "separate": "ˈsepəreɪt",
+    "could": "kʊd",
+    "behaviour": "bɪˈheɪvjə(r)",
+    "around": "əˈraʊnd",
+    "arrive": "əˈraɪv",
+    "career": "kəˈrɪə(r)",
+    "spring": "sprɪŋ",
+    "arise": "əˈraɪz",
+    "arrange": "əˈreɪndʒ",
+    "surround": "səˈraʊnd",
+    "garage": "ˈɡærɑːʒ",
+    "courage": "ˈkʌrɪdʒ",
+    "thorough": "ˈθʌrə",
+    "giraffe": "dʒəˈrɑːf"
+  },
+  "examples": {
+    "with": [
+      "She went to the library with her friends.",
+      "她和朋友们一起去了图书馆。"
+    ],
+    "this": [
+      "This is my first step toward the exam.",
+      "这是我迈向考试的第一步。"
+    ],
+    "which": [
+      "This is the book which changed my mind.",
+      "这就是那本改变我想法的书。"
+    ],
+    "would": [
+      "I would like to study English every day.",
+      "我想每天学习英语。"
+    ],
+    "yeah": [
+      "Yeah, I finished today's words.",
+      "是的，我完成了今天的单词。"
+    ],
+    "Mr/Mrs/Ms": [
+      "Mr Wang is our English teacher.",
+      "王先生是我们的英语老师。"
+    ],
+    "where": [
+      "This is the classroom where we study.",
+      "这就是我们学习的教室。"
+    ],
+    "both": [
+      "Both answers are correct.",
+      "两个答案都正确。"
+    ],
+    "course": [
+      "Of course, you can learn at your own pace.",
+      "当然，你可以按自己的节奏学习。"
+    ],
+    "research": [
+      "She is doing research on exam vocabulary.",
+      "她正在研究考试词汇。"
+    ],
+    "subject": [
+      "English is my favorite subject.",
+      "英语是我最喜欢的科目。"
+    ],
+    "programme": [
+      "The study programme starts today.",
+      "学习计划从今天开始。"
+    ],
+    "guy": [
+      "That guy is my English teacher.",
+      "那个男生是我的英语老师。"
+    ],
+    "across": [
+      "The bridge goes across the river.",
+      "这座桥横跨河流。"
+    ],
+    "according": [
+      "According to the plan, we will finish in May.",
+      "根据计划，我们将在五月完成。"
+    ],
+    "whose": [
+      "I met a student whose English is excellent.",
+      "我遇到一个英语很好的学生。"
+    ],
+    "used": [
+      "I am used to studying in the morning.",
+      "我习惯早上学习。"
+    ],
+    "text": [
+      "Please read the text aloud.",
+      "请大声朗读课文。"
+    ],
+    "context": [
+      "You can guess the word from the context.",
+      "你可以从上下文猜出这个词。"
+    ],
+    "recognise": [
+      "I can recognise this word now.",
+      "我现在能认出这个词了。"
+    ],
+    "victory": [
+      "Small steps lead to victory.",
+      "小步前进，终会胜利。"
+    ],
+    "grab": [
+      "Grab every chance to practise.",
+      "抓住每一次练习的机会。"
+    ],
+    "asset": [
+      "Good habits are a great asset.",
+      "好习惯是宝贵的财富。"
+    ],
+    "bedroom": [
+      "I review words in my bedroom.",
+      "我在卧室复习单词。"
+    ],
+    "boost": [
+      "A short review can boost your memory.",
+      "短暂复习能增强记忆。"
+    ],
+    "lobby": [
+      "We waited in the hotel lobby.",
+      "我们在酒店大厅等候。"
+    ],
+    "website": [
+      "The official website has the exam notice.",
+      "官网有考试通知。"
+    ],
+    "blog": [
+      "He writes a blog about learning English.",
+      "他写一个关于学英语的博客。"
+    ],
+    "email": [
+      "I sent an email to my teacher.",
+      "我给老师发了一封电子邮件。"
+    ],
+    "password": [
+      "Do not share your password with others.",
+      "不要把你的密码告诉别人。"
+    ],
+    "AI/artificial intelligence": [
+      "AI can help us learn words.",
+      "人工智能可以帮助我们学单词。"
+    ],
+    "ATM/Automatic Teller Machine": [
+      "I withdrew some money from the ATM.",
+      "我从自动取款机取了一些钱。"
+    ],
+    "PE/physical education": [
+      "We have PE class on Friday.",
+      "我们周五有体育课。"
+    ],
+    "T-shirt": [
+      "He is wearing a blue T-shirt.",
+      "他穿着一件蓝色 T 恤。"
+    ],
+    "a.m.": [
+      "The exam starts at nine a.m.",
+      "考试上午九点开始。"
+    ],
+    "p.m.": [
+      "I study from eight to ten p.m.",
+      "我晚上八点到十点学习。"
+    ],
+    "make-up": [
+      "She never wears make-up.",
+      "她从不化妆。"
+    ],
+    "high-tech": [
+      "This is a high-tech classroom.",
+      "这是一个高科技教室。"
+    ],
+    "well-known": [
+      "The school is well-known in Shandong.",
+      "这所学校在山东很有名。"
+    ],
+    "hip-hop": [
+      "He enjoys hip-hop music.",
+      "他喜欢嘻哈音乐。"
+    ],
+    "IOT/Internet of things": [
+      "IOT connects everyday devices to the internet.",
+      "物联网把日常设备连接到互联网。"
+    ],
+    "co-worker": [
+      "My co-worker helped me with the report.",
+      "我的同事帮我完成了报告。"
+    ],
+    "snowboarding": [
+      "He tried snowboarding for the first time.",
+      "他第一次尝试单板滑雪。"
+    ],
+    "Confucius": [
+      "Confucius is a famous Chinese thinker.",
+      "孔子是中国著名的思想家。"
+    ],
+    "Confucianism": [
+      "Confucianism has shaped Chinese culture.",
+      "儒家思想塑造了中国文化。"
+    ],
+    "flowchart": [
+      "The flowchart shows the study plan.",
+      "流程图展示了学习计划。"
+    ],
+    "hotdog": [
+      "I bought a hotdog for lunch.",
+      "我买了一个热狗当午餐。"
+    ],
+    "o’clock": [
+      "I get up at six o’clock.",
+      "我六点起床。"
+    ],
+    "goodbye": [
+      "She waved goodbye at the station.",
+      "她在车站挥手告别。"
+    ],
+    "Wi-Fi": [
+      "The library offers free Wi-Fi.",
+      "图书馆提供免费 Wi-Fi。"
+    ],
+    "E-hailing": [
+      "E-hailing makes it easier to get a taxi.",
+      "网约车让打车更方便。"
+    ],
+    "grandchild/grandson/granddaughter": [
+      "Their grandchild is learning to read.",
+      "他们的孙子正在学认字。"
+    ],
+    "grandparent/grandfather/granddad/grandpa/grandmother/grandma": [
+      "My grandparents live in the countryside.",
+      "我的祖父母住在乡下。"
+    ],
+    "salesman/saleswoman/salesperson": [
+      "The salesperson explained the product.",
+      "销售人员介绍了产品。"
+    ],
+    "television/TV": [
+      "We watched an English programme on TV.",
+      "我们在电视上看了一个英语节目。"
+    ],
+    "colour": [
+      "What is your favourite colour?",
+      "你最喜欢什么颜色？"
+    ],
+    "organisation": [
+      "She works for a health organisation.",
+      "她在一家健康机构工作。"
+    ],
+    "resource": [
+      "The website is a useful learning resource.",
+      "这个网站是有用的学习资源。"
+    ],
+    "client": [
+      "The client asked for a clearer report.",
+      "客户要求报告更清晰。"
+    ],
+    "weapon": [
+      "Knowledge is a powerful weapon.",
+      "知识是有力的武器。"
+    ],
+    "sector": [
+      "He works in the education sector.",
+      "他在教育行业工作。"
+    ],
+    "estate": [
+      "They live in a quiet housing estate.",
+      "他们住在一个安静的住宅区。"
+    ],
+    "initiative": [
+      "She took the initiative to start a study group.",
+      "她主动发起了一个学习小组。"
+    ],
+    "crucial": [
+      "Daily review is crucial to remembering words.",
+      "每日复习对记住单词至关重要。"
+    ],
+    "implement": [
+      "We will implement the plan next week.",
+      "我们将在下周执行这个计划。"
+    ],
+    "smooth": [
+      "The road to success is not always smooth.",
+      "通往成功的路并不总是平坦的。"
+    ],
+    "weigh": [
+      "The bag weighs about two kilos.",
+      "这个包大约重两公斤。"
+    ],
+    "guitar": [
+      "He plays the guitar every evening.",
+      "他每天晚上弹吉他。"
+    ],
+    "vacation": [
+      "We plan to travel during the summer vacation.",
+      "我们计划在暑假期间旅行。"
+    ],
+    "tackle": [
+      "We need to tackle this problem together.",
+      "我们需要一起解决这个问题。"
+    ],
+    "Olympic": [
+      "She dreams of competing in the Olympic Games.",
+      "她梦想参加奥运会。"
+    ],
+    "insight": [
+      "The book gives us insight into Chinese culture.",
+      "这本书让我们深入了解中国文化。"
+    ],
+    "episode": [
+      "This is the first episode of the series.",
+      "这是该系列的第一集。"
+    ],
+    "highlight": [
+      "The teacher will highlight the key words.",
+      "老师会标出关键词。"
+    ],
+    "trousers": [
+      "He bought a new pair of trousers.",
+      "他买了一条新裤子。"
+    ],
+    "guideline": [
+      "Follow the guideline when you write a summary.",
+      "写摘要时请遵循这项指南。"
+    ],
+    "incredible": [
+      "Her progress in English is incredible.",
+      "她的英语进步令人难以置信。"
+    ],
+    "ski": [
+      "They plan to ski in the mountains this winter.",
+      "他们计划今年冬天去山里滑雪。"
+    ],
+    "tent": [
+      "We put up a tent by the lake.",
+      "我们在湖边搭了帐篷。"
+    ],
+    "innovation": [
+      "Innovation often comes from small ideas.",
+      "创新常常来自小小的想法。"
+    ],
+    "domain": [
+      "Vocabulary is an important domain of language learning.",
+      "词汇是语言学习的重要领域。"
+    ],
+    "integrity": [
+      "Personal integrity matters more than quick success.",
+      "个人正直比快速成功更重要。"
+    ],
+    "weird": [
+      "It sounds weird, but it helps me remember.",
+      "听起来很奇怪，但它帮我记住了。"
+    ],
+    "virtual": [
+      "We took a virtual tour of the museum.",
+      "我们进行了一次博物馆虚拟参观。"
+    ],
+    "sidewalk": [
+      "Walk on the sidewalk, not in the road.",
+      "走人行道，不要走在车道上。"
+    ],
+    "backwards": [
+      "Read the sentence backwards to check the spelling.",
+      "倒着读这个句子来检查拼写。"
+    ],
+    "pizza": [
+      "We ordered a pizza for dinner.",
+      "我们晚餐点了一份披萨。"
+    ],
+    "venue": [
+      "The exam venue will be announced later.",
+      "考试地点稍后公布。"
+    ],
+    "dolphin": [
+      "We saw a dolphin near the boat.",
+      "我们在船附近看到一只海豚。"
+    ],
+    "hockey": [
+      "He plays hockey after class.",
+      "他课后打冰球。"
+    ],
+    "aisle": [
+      "Please keep the aisle clear.",
+      "请保持过道畅通。"
+    ],
+    "specialty": [
+      "Her specialty is teaching vocabulary.",
+      "她的专长是教词汇。"
+    ],
+    "motorway": [
+      "The motorway was busy this morning.",
+      "今天早上高速公路很繁忙。"
+    ],
+    "sunshine": [
+      "The sunshine made the room warm.",
+      "阳光让房间变得温暖。"
+    ],
+    "jewellery": [
+      "She keeps her jewellery in a small box.",
+      "她把首饰放在一个小盒子里。"
+    ],
+    "rubber": [
+      "The tyre is made of rubber.",
+      "轮胎是用橡胶做的。"
+    ],
+    "alert": [
+      "Stay alert when you read the question.",
+      "读题时要保持警觉。"
+    ],
+    "memo": [
+      "I wrote a memo about the meeting.",
+      "我写了一份关于会议的备忘录。"
+    ],
+    "snack": [
+      "I brought a healthy snack to class.",
+      "我带了一份健康零食去上课。"
+    ],
+    "apologise": [
+      "You should apologise for being late.",
+      "你应该为迟到道歉。"
+    ],
+    "strawberry": [
+      "She put a strawberry on the cake.",
+      "她在蛋糕上放了一颗草莓。"
+    ],
+    "firefighter": [
+      "The firefighter saved the family.",
+      "消防员救出了这一家人。"
+    ],
+    "fireplace": [
+      "We sat by the fireplace and talked.",
+      "我们坐在壁炉旁聊天。"
+    ],
+    "mosque": [
+      "The mosque is a place of worship.",
+      "清真寺是礼拜场所。"
+    ],
+    "cereal": [
+      "I have cereal for breakfast.",
+      "我早餐吃麦片。"
+    ],
+    "reunion": [
+      "The family reunion is in October.",
+      "家庭聚会定在十月。"
+    ],
+    "addict": [
+      "He is a coffee addict.",
+      "他是个咖啡迷。"
+    ],
+    "indoor": [
+      "We played an indoor game because of the rain.",
+      "因为下雨，我们玩了室内游戏。"
+    ],
+    "pumpkin": [
+      "They made soup with pumpkin.",
+      "他们用南瓜做了汤。"
+    ],
+    "crisp": [
+      "The apple is sweet and crisp.",
+      "这个苹果又甜又脆。"
+    ],
+    "litter": [
+      "Please do not litter in the park.",
+      "请不要在公园里乱扔垃圾。"
+    ],
+    "safeguard": [
+      "We must safeguard our personal information.",
+      "我们必须保护个人信息。"
+    ],
+    "bookshop": [
+      "I found this dictionary in a bookshop.",
+      "我在一家书店找到了这本词典。"
+    ],
+    "clown": [
+      "The clown made the children laugh.",
+      "小丑把孩子们逗笑了。"
+    ],
+    "sunglasses": [
+      "She wears sunglasses on sunny days.",
+      "晴天时她戴太阳镜。"
+    ],
+    "massage": [
+      "A short massage helped him relax.",
+      "短暂按摩让他放松了。"
+    ],
+    "burger": [
+      "He ordered a burger and a drink.",
+      "他点了一个汉堡和一杯饮料。"
+    ],
+    "invoice": [
+      "Please send the invoice by email.",
+      "请通过电子邮件发送发票。"
+    ],
+    "fireworks": [
+      "We watched the fireworks on New Year's Eve.",
+      "我们在除夕看了烟花。"
+    ],
+    "hairdresser": [
+      "She has an appointment with her hairdresser.",
+      "她和理发师约好了。"
+    ],
+    "euro": [
+      "The ticket costs ten euros.",
+      "这张票十欧元。"
+    ],
+    "relay": [
+      "They won the relay race.",
+      "他们赢得了接力赛。"
+    ],
+    "curry": [
+      "This curry is too spicy for me.",
+      "这份咖喱对我来说太辣了。"
+    ],
+    "racket": [
+      "I bought a new tennis racket.",
+      "我买了一个新网球拍。"
+    ],
+    "surname": [
+      "Please write your surname first.",
+      "请先写你的姓。"
+    ],
+    "mango": [
+      "The mango is sweet and juicy.",
+      "这个芒果又甜又多汁。"
+    ],
+    "vocation": [
+      "Teaching is more than a job; it is a vocation.",
+      "教学不只是一份工作，更是一种使命。"
+    ],
+    "motorbike": [
+      "He rides a motorbike to work.",
+      "他骑摩托车上班。"
+    ],
+    "stationery": [
+      "I need to buy some stationery.",
+      "我需要买一些文具。"
+    ],
+    "handmade": [
+      "This is a handmade card.",
+      "这是一张手工制作的卡片。"
+    ],
+    "headteacher": [
+      "The headteacher spoke at the meeting.",
+      "校长在会上发言。"
+    ],
+    "cashier": [
+      "The cashier gave me the change.",
+      "收银员找给我零钱。"
+    ],
+    "timid": [
+      "She was too timid to ask a question.",
+      "她太胆小了，不敢提问。"
+    ],
+    "headphone": [
+      "He listens to English with headphones.",
+      "他用耳机听英语。"
+    ],
+    "plumber": [
+      "We called a plumber to fix the pipe.",
+      "我们叫了水管工来修管子。"
+    ],
+    "riddle": [
+      "Can you solve this riddle?",
+      "你能猜出这个谜语吗？"
+    ],
+    "guidebook": [
+      "The guidebook lists the best places to visit.",
+      "这本旅行指南列出了最好的景点。"
+    ],
+    "crayon": [
+      "The child drew a picture with a crayon.",
+      "孩子用蜡笔画了一幅画。"
+    ],
+    "adorable": [
+      "The little cat is adorable.",
+      "这只小猫很可爱。"
+    ],
+    "smog": [
+      "The smog made it hard to see the mountains.",
+      "雾霾使人很难看见群山。"
+    ],
+    "toothbrush": [
+      "Remember to change your toothbrush regularly.",
+      "记得定期更换牙刷。"
+    ],
+    "toothpaste": [
+      "I forgot to pack my toothpaste.",
+      "我忘了带牙膏。"
+    ],
+    "giraffe": [
+      "A giraffe has a very long neck.",
+      "长颈鹿的脖子很长。"
+    ],
+    "omelette": [
+      "I made an omelette for breakfast.",
+      "我早餐做了煎蛋卷。"
+    ],
+    "calligraphy": [
+      "He practises Chinese calligraphy every Sunday.",
+      "他每周日练习中国书法。"
+    ],
+    "retell": [
+      "Please retell the story in your own words.",
+      "请用你自己的话复述这个故事。"
+    ],
+    "sportswear": [
+      "This shop sells sportswear.",
+      "这家店卖运动服。"
+    ],
+    "toothache": [
+      "I have a toothache and need to see a dentist.",
+      "我牙疼，需要去看牙医。"
+    ],
+    "backache": [
+      "Sitting too long gives me a backache.",
+      "坐太久会让我背痛。"
+    ],
+    "stomachache": [
+      "She stayed home because of a stomachache.",
+      "她因为胃痛待在家里。"
+    ],
+    "washroom": [
+      "The washroom is at the end of the hall.",
+      "洗手间在走廊尽头。"
+    ],
+    "hairdryer": [
+      "The hotel provides a hairdryer.",
+      "酒店提供吹风机。"
+    ],
+    "sandstorm": [
+      "The sandstorm reduced visibility to a few metres.",
+      "沙尘暴把能见度降到了几米。"
+    ],
+    "IT/information technology": [
+      "She works in IT and uses English every day.",
+      "她从事信息技术工作，每天都要用英语。"
+    ],
+    "it": [
+      "It is not difficult if you practise every day.",
+      "如果你每天练习，它并不难。"
+    ],
+    "PC/personal computer": [
+      "I use a PC to review new words.",
+      "我用个人电脑复习新词。"
+    ],
+    "of": [
+      "She is a friend of mine.",
+      "她是我的一位朋友。"
+    ],
+    "to": [
+      "I go to school by bus.",
+      "我坐公交车上学。"
+    ],
+    "café": [
+      "We met at a small café near the university.",
+      "我们在大学附近的一家小咖啡馆见面。"
+    ],
+    "lead": [
+      "Good habits lead to better results.",
+      "好习惯带来更好的结果。"
+    ]
+  },
+  "phrases": {
+    "with": [
+      [
+        "with the help of",
+        "在……的帮助下"
+      ],
+      [
+        "with regard to",
+        "关于；至于"
+      ]
+    ],
+    "have/has": [
+      [
+        "have to",
+        "不得不；必须"
+      ],
+      [
+        "have fun",
+        "玩得开心"
+      ]
+    ],
+    "as": [
+      [
+        "as well as",
+        "也；和；除……之外"
+      ],
+      [
+        "as a result",
+        "因此；结果"
+      ]
+    ],
+    "do/does": [
+      [
+        "do one's best",
+        "尽最大努力"
+      ],
+      [
+        "do well in",
+        "在……方面做得好"
+      ]
+    ],
+    "be (am, is, are)": [
+      [
+        "be able to",
+        "能够"
+      ],
+      [
+        "be interested in",
+        "对……感兴趣"
+      ]
+    ],
+    "to": [
+      [
+        "to and fro",
+        "来回地；往返地"
+      ]
+    ],
+    "of": [
+      [
+        "of course",
+        "当然"
+      ]
+    ],
+    "for": [
+      [
+        "for example",
+        "例如"
+      ]
+    ],
+    "in": [
+      [
+        "in fact",
+        "事实上"
+      ],
+      [
+        "in order to",
+        "为了"
+      ]
+    ],
+    "on": [
+      [
+        "on time",
+        "准时"
+      ]
+    ],
+    "at": [
+      [
+        "at last",
+        "最后；终于"
+      ]
+    ],
+    "by": [
+      [
+        "by the way",
+        "顺便说一下"
+      ]
+    ]
+  }
+}

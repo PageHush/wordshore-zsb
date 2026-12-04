@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d332d">
+  <meta name="description" content="词岸：为山东专升本英语零基础学习者打造的 3000 词离线学习工作台。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'">
+  <meta name="referrer" content="no-referrer">
+  <title>词岸 · 山东专升本英语工作台</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.7 12 3.5l8.5 7.2V20a1 1 0 0 1-1 1h-5.2v-6.5H9.7V21H4.5a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M8 7h8"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="m18.5 15 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="m5 3 .6 1.7 1.7.6-1.7.6L5 7.6l-.6-1.7-1.7-.6 1.7-.6z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21h-4v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3v-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.5V3h4v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.1v4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15 9a4 4 0 0 1 0 6"/><path d="M17.7 6.3a8 8 0 0 1 0 11.4"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4.4 0 7-2.8 7-6.7 0-3.4-2.2-6.6-5.2-9.8.2 3-1 4.5-2.2 5.3.2-3.9-1.6-6.7-3.1-7.8.1 4.1-3.5 7.6-3.5 12.1C5 19.1 7.8 22 12 22z"/><path d="M9.5 17.3c0 1.4 1.1 2.4 2.5 2.4s2.5-1 2.5-2.4c0-1.5-1.2-2.7-2.5-4.1-1.3 1.4-2.5 2.6-2.5 4.1z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 6.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5"/><path d="M4 17v-5h5"/><path d="M6.1 9a7 7 0 0 1 11.4-2L20 12M4 12l2.5 5a7 7 0 0 0 11.4-2"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 21h16"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 10v7M14 10v7"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 4.5-1 11-11a2.1 2.1 0 0 0-3-3l-11 11z"/><path d="m14.5 6.5 3 3"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="4" width="14" height="16" rx="2"/><path d="M3 7v13a2 2 0 0 0 2 2h12"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.2 5.4-5.4 2.2 2.2-5.4z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.8 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V17c3 2 9 2 12 0v-5.5"/><path d="M22 9v6"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h.01M18 14h.01M9 14h6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <div class="sidebar-inner">
+        <a class="brand" href="#/today" data-route="today" aria-label="词岸首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M7 24.5c4.8-5.7 8.6-5.7 13.4 0s8.6 5.7 13.4 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M7 30c4.8-5.7 8.6-5.7 13.4 0s8.6 5.7 13.4 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".5"/><circle cx="28" cy="11" r="3.5" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-copy">
+            <strong>词岸</strong>
+            <small>WORD SHORE</small>
+          </span>
+        </a>
+
+        <div class="exam-pill">
+          <span class="exam-pill-dot"></span>
+          <span>山东专升本 · 2028</span>
+        </div>
+
+        <nav class="side-nav">
+          <button class="nav-item is-active" type="button" data-route="today">
+            <svg class="icon"><use href="#i-home"></use></svg>
+            <span>今日学习</span>
+            <span class="nav-dot" aria-hidden="true"></span>
+          </button>
+          <button class="nav-item" type="button" data-route="words">
+            <svg class="icon"><use href="#i-book"></use></svg>
+            <span>官方词库</span>
+            <span class="nav-count" id="nav-word-count">3000</span>
+          </button>
+          <button class="nav-item" type="button" data-route="training">
+            <svg class="icon"><use href="#i-spark"></use></svg>
+            <span>训练场</span>
+            <span class="nav-badge" id="nav-due-badge" hidden>0</span>
+          </button>
+          <button class="nav-item" type="button" data-route="report">
+            <svg class="icon"><use href="#i-chart"></use></svg>
+            <span>学习报告</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+
+        <div class="coastal-note" aria-hidden="true">
+          <svg viewBox="0 0 200 62" fill="none" preserveAspectRatio="none">
+            <path d="M1 48c22-19 33 11 55-2s28-1 43-8 30-20 49-9 31 20 51 8" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4"/>
+            <path d="M1 57c26-13 41 5 62-4s29-9 47-4 31 4 44-2 27-8 45-1" stroke="currentColor" stroke-width="1.2" opacity=".4"/>
+            <circle cx="145" cy="20" r="3" fill="#e97652"/>
+          </svg>
+          <p>每天向岸，靠近一点。</p>
+        </div>
+
+        <button class="shield-card" type="button" data-route="security">
+          <span class="shield-icon"><svg class="icon"><use href="#i-shield"></use></svg></span>
+          <span class="shield-copy">
+            <strong>本地护盾已开启</strong>
+            <small>零联网 · 数据留在本机</small>
+          </span>
+          <svg class="icon shield-arrow"><use href="#i-arrow-right"></use></svg>
+        </button>
+
+        <div class="sidebar-foot">
+          <button class="side-foot-btn" type="button" data-route="settings" aria-label="设置">
+            <svg class="icon"><use href="#i-settings"></use></svg>
+            <span>设置</span>
+          </button>
+          <span class="version">v1.0</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="mobile-brand" type="button" data-route="today" aria-label="词岸首页">
+          <span class="brand-mark brand-mark-small" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M7 24.5c4.8-5.7 8.6-5.7 13.4 0s8.6 5.7 13.4 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M7 30c4.8-5.7 8.6-5.7 13.4 0s8.6 5.7 13.4 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".5"/><circle cx="28" cy="11" r="3.5" fill="currentColor"/></svg>
+          </span>
+          <span>词岸</span>
+        </button>
+
+        <div class="topbar-context">
+          <p class="topbar-kicker" id="today-label">2026年12月4日 · 星期五</p>
+          <strong id="greeting">晚上好，今天也向岸一步。</strong>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="streak-chip" title="连续学习天数">
+            <svg class="icon"><use href="#i-flame"></use></svg>
+            <span><b id="top-streak">0</b> 天</span>
+          </div>
+          <button class="icon-btn" type="button" id="theme-toggle" aria-label="切换主题" title="切换主题">
+            <svg class="icon icon-moon"><use href="#i-moon"></use></svg>
+            <svg class="icon icon-sun"><use href="#i-sun"></use></svg>
+          </button>
+          <button class="icon-btn" type="button" data-route="settings" aria-label="打开设置" title="设置">
+            <svg class="icon"><use href="#i-settings"></use></svg>
+          </button>
+          <button class="avatar-button" type="button" data-route="report" aria-label="查看学习报告">
+            <span class="avatar-seal">岸</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content" id="main" tabindex="-1">
+        <section class="view is-active" id="view-today" data-view="today" aria-labelledby="today-heading">
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>YOUR DAILY CROSSING</p>
+              <h1 id="today-heading">今天，向岸多走一步。</h1>
+            </div>
+            <p class="intro-note">不追求一次记住，<br>只追求今天比昨天更熟。</p>
+          </div>
+
+          <div class="hero-grid">
+            <article class="hero-card">
+              <div class="hero-texture" aria-hidden="true">
+                <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" fill="none">
+                  <path d="M-40 310c92-72 168-54 242-9s137 41 224-4 172-102 254-42" stroke="rgba(232,228,204,.22)" stroke-width="1.2"/>
+                  <path d="M-30 336c85-56 158-42 232-4s148 39 235-16 153-72 240-31" stroke="rgba(232,228,204,.12)" stroke-width="1"/>
+                  <path d="M-20 364c96-42 174-31 238 1s137 33 219-9 159-67 246-36" stroke="rgba(232,228,204,.08)" stroke-width="1"/>
+                  <circle cx="512" cy="86" r="112" stroke="rgba(221,235,154,.15)" stroke-width="1"/>
+                  <circle cx="512" cy="86" r="78" stroke="rgba(221,235,154,.11)" stroke-width="1"/>
+                  <circle cx="512" cy="86" r="44" stroke="rgba(221,235,154,.09)" stroke-width="1"/>
+                  <circle cx="512" cy="86" r="4" fill="#ddeb9a"/>
+                  <path d="M512 86 575 48" stroke="rgba(221,235,154,.35)" stroke-width="1" stroke-dasharray="2 4"/>
+                </svg>
+              </div>
+              <div class="hero-topline">
+                <span class="hero-badge"><span class="pulse-dot"></span><span id="hero-level-label">零基础起航计划</span></span>
+                <span class="hero-coord">36.67°N · 117.00°E</span>
+              </div>
+              <div class="countdown-block">
+                <p class="hero-label">距离 2028 山东专升本 · 预计</p>
+                <div class="countdown-row">
+                  <span class="countdown-number" id="days-left">—</span>
+                  <span class="countdown-unit">天</span>
+                </div>
+                <p class="countdown-date" id="target-date-label">2028 年 3 月 25 日</p>
+              </div>
+              <div class="hero-progress">
+                <div class="hero-progress-head">
+                  <span>整体进度</span>
+                  <span><b id="hero-progress-count">0</b> / 3,000 词</span>
+                </div>
+                <div class="progress-track progress-track-light"><span id="hero-progress-bar" style="width:0%"></span></div>
+              </div>
+              <div class="hero-actions">
+                <button class="btn btn-paper" type="button" id="hero-start">
+                  开始今日学习
+                  <svg class="icon"><use href="#i-arrow-right"></use></svg>
+                </button>
+                <button class="btn btn-ghost-light" type="button" data-route="training">查看训练场</button>
+              </div>
+              <div class="hero-route" aria-hidden="true">
+                <span class="route-start">现在</span>
+                <div class="route-line"><span id="hero-route-dot"></span></div>
+                <span class="route-end">2028.03</span>
+              </div>
+            </article>
+
+            <article class="panel today-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">TODAY'S PLAN</p>
+                  <h2>今日学习单</h2>
+                </div>
+                <div class="streak-badge"><svg class="icon"><use href="#i-flame"></use></svg><span><b id="today-streak">0</b> 天</span></div>
+              </div>
+              <div class="plan-ring-wrap">
+                <div class="plan-ring" id="today-ring" style="--ring-progress:0">
+                  <div class="plan-ring-inner">
+                    <span class="plan-ring-value" id="today-ring-value">0%</span>
+                    <small>今日完成</small>
+                  </div>
+                </div>
+                <div class="plan-ring-copy">
+                  <strong id="today-minutes">约 18 分钟</strong>
+                  <span id="today-plan-note">从第一个词开始</span>
+                </div>
+              </div>
+              <ul class="task-list" id="today-task-list">
+                <li class="task-item" data-task="new">
+                  <span class="task-check"><svg class="icon"><use href="#i-plus"></use></svg></span>
+                  <span class="task-name"><b>新词</b><small>建立第一印象</small></span>
+                  <span class="task-value"><b id="task-new-done">0</b>/<span id="task-new-goal">12</span></span>
+                </li>
+                <li class="task-item" data-task="review">
+                  <span class="task-check"><svg class="icon"><use href="#i-refresh"></use></svg></span>
+                  <span class="task-name"><b>间隔复习</b><small>在遗忘前再见一次</small></span>
+                  <span class="task-value"><b id="task-review-done">0</b>/<span id="task-review-goal">0</span></span>
+                </li>
+                <li class="task-item" data-task="quiz">
+                  <span class="task-check"><svg class="icon"><use href="#i-zap"></use></svg></span>
+                  <span class="task-name"><b>随堂小测</b><small>5 分钟，检验真实记忆</small></span>
+                  <span class="task-value"><b id="task-quiz-done">0</b>/<span>1</span></span>
+                </li>
+              </ul>
+              <button class="btn btn-ink btn-full" type="button" id="today-start">
+                继续今日学习
+                <svg class="icon"><use href="#i-arrow-right"></use></svg>
+              </button>
+              <p class="panel-hint"><svg class="icon"><use href="#i-clock"></use></svg><span id="next-review-hint">完成后，明天回来复习</span></p>
+            </article>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card">
+              <span class="stat-icon stat-icon-green"><svg class="icon"><use href="#i-award"></use></svg></span>
+              <div><p>已掌握</p><strong id="stat-mastered">0</strong><small>个词</small></div>
+              <span class="stat-spark" aria-hidden="true">↗</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-icon stat-icon-coral"><svg class="icon"><use href="#i-refresh"></use></svg></span>
+              <div><p>待复习</p><strong id="stat-due">0</strong><small>个词</small></div>
+              <span class="stat-caption">今天到期</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-icon stat-icon-sand"><svg class="icon"><use href="#i-layers"></use></svg></span>
+              <div><p>学习中</p><strong id="stat-learning">0</strong><small>个词</small></div>
+              <span class="stat-caption" id="stat-accuracy">正确率 —</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-icon stat-icon-ink"><svg class="icon"><use href="#i-flame"></use></svg></span>
+              <div><p>连续学习</p><strong id="stat-streak">0</strong><small>天</small></div>
+              <span class="stat-caption" id="stat-today-count">今日 0 词</span>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel route-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">THE LONG ROUTE</p>
+                  <h2>三千词航线</h2>
+                </div>
+                <button class="text-btn" type="button" data-route="report">查看报告 <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+              </div>
+              <p class="panel-desc">遵循官方词表的三层结构，从日常高频词开始，逐步走向拓展模块。</p>
+              <div class="stage-route" id="stage-route">
+                <div class="stage-node" data-stage="entry">
+                  <div class="stage-node-top"><span class="stage-index">01</span><span class="stage-tag">入学基础</span></div>
+                  <h3>入门层</h3>
+                  <p>2,100 个高频基础词</p>
+                  <div class="progress-track"><span data-stage-bar="entry" style="width:0%"></span></div>
+                  <small><b data-stage-count="entry">0</b> / 2,100</small>
+                </div>
+                <div class="stage-node" data-stage="core">
+                  <div class="stage-node-top"><span class="stage-index">02</span><span class="stage-tag">基础模块</span></div>
+                  <h3>核心层</h3>
+                  <p>500 个重点词</p>
+                  <div class="progress-track progress-track-coral"><span data-stage-bar="core" style="width:0%"></span></div>
+                  <small><b data-stage-count="core">0</b> / 500</small>
+                </div>
+                <div class="stage-node" data-stage="extend">
+                  <div class="stage-node-top"><span class="stage-index">03</span><span class="stage-tag">拓展模块</span></div>
+                  <h3>拓展层</h3>
+                  <p>400 个进阶词</p>
+                  <div class="progress-track progress-track-sand"><span data-stage-bar="extend" style="width:0%"></span></div>
+                  <small><b data-stage-count="extend">0</b> / 400</small>
+                </div>
+              </div>
+              <div class="route-footer">
+                <span><svg class="icon"><use href="#i-compass"></use></svg>按官方顺序分层 · 同层按词频排序</span>
+                <span id="route-remaining">还剩 3,000 词</span>
+              </div>
+            </article>
+
+            <article class="panel word-of-day" id="word-of-day">
+              <div class="wod-head">
+                <p class="eyebrow">WORD OF THE DAY</p>
+                <button class="round-icon-btn" type="button" id="wod-audio" aria-label="播放今日单词发音">
+                  <svg class="icon"><use href="#i-volume"></use></svg>
+                </button>
+              </div>
+              <div class="wod-main">
+                <span class="wod-stage" id="wod-stage">入门层</span>
+                <h2 id="wod-word">shore</h2>
+                <p class="wod-phonetic" id="wod-phonetic">/ʃɔːr/</p>
+                <p class="wod-meaning" id="wod-meaning">n. 岸；海岸</p>
+              </div>
+              <div class="wod-example">
+                <p id="wod-example-en">Every wave brings us closer to the shore.</p>
+                <span id="wod-example-zh">每一道浪，都让我们离岸更近一点。</span>
+              </div>
+              <div class="wod-footer">
+                <span id="wod-pos">NOUN</span>
+                <button class="link-btn" type="button" id="wod-open">打开词卡 <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid lower-grid">
+            <article class="panel activity-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">WEEKLY CURRENT</p>
+                  <h2>本周学习潮汐</h2>
+                </div>
+                <span class="panel-meta" id="week-total">0 词</span>
+              </div>
+              <div class="activity-chart" id="week-chart" aria-label="最近七天学习词数"></div>
+              <div class="chart-legend">
+                <span><i class="legend-dot legend-dot-green"></i>新学</span>
+                <span><i class="legend-dot legend-dot-coral"></i>复习</span>
+                <span class="chart-note" id="week-note">今天，先留下一格。</span>
+              </div>
+            </article>
+
+            <article class="panel guide-panel">
+              <div class="guide-ornament" aria-hidden="true">
+                <svg viewBox="0 0 120 120" fill="none"><circle cx="88" cy="30" r="46" stroke="currentColor" stroke-width="1" opacity=".18"/><circle cx="88" cy="30" r="30" stroke="currentColor" stroke-width="1" opacity=".14"/><path d="m88 14 4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="currentColor" opacity=".5"/></svg>
+              </div>
+              <p class="eyebrow">ZERO-BASE FIELD NOTES</p>
+              <h2>零基础，先学什么？</h2>
+              <p class="guide-lead">不用从 A 背到 Z。先认识最常用的生活词，再回到考纲，你会轻松很多。</p>
+              <ol class="guide-steps">
+                <li><span>01</span><p><b>先认词，不拼写</b><small>看到英文能想起中文，就是有效的一步。</small></p></li>
+                <li><span>02</span><p><b>每天 12 个，不断线</b><small>3000 词约 250 天走完，留足 7 个月复习。</small></p></li>
+                <li><span>03</span><p><b>睡前再回来一次</b><small>短时复现，比一次坐两小时更可靠。</small></p></li>
+              </ol>
+              <button class="link-btn" type="button" id="open-guide">查看零基础学习法 <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </article>
+          </div>
+
+          <div class="syllabus-strip">
+            <span class="syllabus-label"><svg class="icon"><use href="#i-info"></use></svg>考纲速览</span>
+            <span>英语 100 分 · 120 分钟</span>
+            <i></i>
+            <span>词表依据《高等职业教育专科英语课程标准（2021 年版）》</span>
+            <i></i>
+            <button class="inline-link" type="button" data-route="settings">查看依据</button>
+          </div>
+        </section>
+
+        <section class="view" id="view-words" data-view="words" aria-labelledby="words-heading" hidden>
+          <div class="page-intro compact">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>THE OFFICIAL 3,000</p>
+              <h1 id="words-heading">官方词库</h1>
+              <p class="intro-sub">不是一份随便的单词表。3,000 个词，严格对应山东专升本英语考试所依据的词表。</p>
+            </div>
+            <div class="library-head-stat">
+              <span>词库总量</span>
+              <strong>3,000</strong>
+              <small>入门 2,100 · 核心 500 · 拓展 400</small>
+            </div>
+          </div>
+
+          <div class="library-toolbar">
+            <label class="search-field">
+              <svg class="icon"><use href="#i-search"></use></svg>
+              <input id="word-search" type="search" inputmode="search" autocomplete="off" placeholder="搜英文、中文释义，或 A–Z…" aria-label="搜索词库">
+              <kbd>/</kbd>
+            </label>
+            <div class="toolbar-actions">
+              <button class="filter-trigger" type="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-panel">
+                <svg class="icon"><use href="#i-layers"></use></svg>
+                <span>筛选</span>
+                <span class="filter-count" id="filter-count" hidden>0</span>
+              </button>
+              <div class="view-switch" role="group" aria-label="显示方式">
+                <button class="is-active" type="button" id="view-list-btn" aria-label="列表视图"><svg class="icon"><use href="#i-book"></use></svg></button>
+                <button type="button" id="view-cards-btn" aria-label="卡片视图"><svg class="icon"><use href="#i-cards"></use></svg></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-panel" id="filter-panel" hidden>
+            <div class="filter-group">
+              <span class="filter-label">词表层</span>
+              <div class="chip-row" data-filter-group="stage">
+                <button class="chip is-active" type="button" data-filter-value="all">全部</button>
+                <button class="chip" type="button" data-filter-value="entry">入门层</button>
+                <button class="chip" type="button" data-filter-value="core">核心层</button>
+                <button class="chip" type="button" data-filter-value="extend">拓展层</button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <span class="filter-label">学习状态</span>
+              <div class="chip-row" data-filter-group="status">
+                <button class="chip is-active" type="button" data-filter-value="all">全部</button>
+                <button class="chip" type="button" data-filter-value="unseen">未开始</button>
+                <button class="chip" type="button" data-filter-value="learning">学习中</button>
+                <button class="chip" type="button" data-filter-value="mastered">已掌握</button>
+                <button class="chip" type="button" data-filter-value="marked">已收藏</button>
+              </div>
+            </div>
+            <div class="filter-group filter-letter-group">
+              <span class="filter-label">首字母</span>
+              <div class="letter-row" id="letter-filter"></div>
+            </div>
+            <button class="text-btn reset-filters" type="button" id="reset-filters"><svg class="icon"><use href="#i-refresh"></use></svg>重置筛选</button>
+          </div>
+
+          <div class="library-meta">
+            <p id="library-result">全部 3,000 个词</p>
+            <p><span class="legend-mark legend-mark-new"></span>未学 <span class="legend-mark legend-mark-learning"></span>学习中 <span class="legend-mark legend-mark-mastered"></span>已掌握</p>
+          </div>
+
+          <div class="word-table" id="word-table" role="list"></div>
+          <div class="empty-panel" id="word-empty" hidden>
+            <span class="empty-orb"><svg class="icon"><use href="#i-search"></use></svg></span>
+            <h3>没有找到这个词</h3>
+            <p>试试更短的片段，或换一个中文关键词。</p>
+            <button class="btn btn-ink" type="button" id="clear-search">清除搜索</button>
+          </div>
+          <div class="load-more-wrap">
+            <button class="btn btn-outline" type="button" id="load-more">加载更多</button>
+            <span id="load-more-label">每次显示 80 个词</span>
+          </div>
+        </section>
+
+        <section class="view" id="view-training" data-view="training" aria-labelledby="training-heading" hidden>
+          <div class="page-intro compact">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>DELIBERATE PRACTICE</p>
+              <h1 id="training-heading">训练场</h1>
+              <p class="intro-sub">认识、回忆、拼写、辨音——用不同的方式，把词真正留在脑子里。</p>
+            </div>
+            <div class="training-summary">
+              <span class="summary-dot"></span>
+              <div><strong id="training-due">0</strong><small>个词等待复习</small></div>
+            </div>
+          </div>
+
+          <div class="mode-grid">
+            <button class="mode-card mode-card-primary" type="button" id="mode-study">
+              <span class="mode-icon"><svg class="icon"><use href="#i-cards"></use></svg></span>
+              <span class="mode-kicker">DAILY SESSION</span>
+              <strong>今日学习</strong>
+              <span class="mode-desc">复习到期词 + 学习新词，按记忆曲线安排。</span>
+              <span class="mode-meta"><b id="mode-study-count">12</b> 个词 · 约 18 分钟</span>
+              <span class="mode-arrow"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+            <button class="mode-card" type="button" id="mode-review">
+              <span class="mode-icon mode-icon-coral"><svg class="icon"><use href="#i-refresh"></use></svg></span>
+              <span class="mode-kicker">SPACED REVIEW</span>
+              <strong>只复习</strong>
+              <span class="mode-desc">把今天到期的词，重新从记忆里捞起来。</span>
+              <span class="mode-meta"><b id="mode-review-count">0</b> 个词到期</span>
+              <span class="mode-arrow"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+            <button class="mode-card" type="button" id="mode-quiz">
+              <span class="mode-icon mode-icon-sand"><svg class="icon"><use href="#i-zap"></use></svg></span>
+              <span class="mode-kicker">QUICK CHECK</span>
+              <strong>随堂小测</strong>
+              <span class="mode-desc">10 道选择，检验你是真的记住，还是眼熟。</span>
+              <span class="mode-meta">约 5 分钟 · 不计入新词</span>
+              <span class="mode-arrow"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+            <button class="mode-card" type="button" id="mode-spell">
+              <span class="mode-icon mode-icon-blue"><svg class="icon"><use href="#i-pen"></use></svg></span>
+              <span class="mode-kicker">SPELLING</span>
+              <strong>拼写训练</strong>
+              <span class="mode-desc">看中文，拼出英文。把“认识”变成“写得出”。</span>
+              <span class="mode-meta">8 个词 · 约 6 分钟</span>
+              <span class="mode-arrow"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+            <button class="mode-card" type="button" id="mode-listen">
+              <span class="mode-icon mode-icon-navy"><svg class="icon"><use href="#i-headphones"></use></svg></span>
+              <span class="mode-kicker">LISTENING</span>
+              <strong>听音辨词</strong>
+              <span class="mode-desc">听见发音，再选出正确释义，训练真实语感。</span>
+              <span class="mode-meta">8 个词 · 约 5 分钟</span>
+              <span class="mode-arrow"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+            <button class="mode-card" type="button" id="mode-weak">
+              <span class="mode-icon mode-icon-rose"><svg class="icon"><use href="#i-target"></use></svg></span>
+              <span class="mode-kicker">WEAK SPOTS</span>
+              <strong>薄弱词回炉</strong>
+              <span class="mode-desc">把反复忘记的词单独拎出来，集中再过一遍。</span>
+              <span class="mode-meta"><b id="mode-weak-count">0</b> 个薄弱词</span>
+              <span class="mode-arrow"><svg class="icon"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+          </div>
+
+          <div class="training-lower">
+            <article class="panel session-preview">
+              <div class="panel-head">
+                <div><p class="eyebrow">UP NEXT</p><h2>下一次复习</h2></div>
+                <svg class="icon panel-head-icon"><use href="#i-clock"></use></svg>
+              </div>
+              <div class="next-review" id="next-review-card">
+                <div class="next-review-date"><strong id="next-review-day">明天</strong><span id="next-review-date">12月5日</span></div>
+                <div class="next-review-copy"><b id="next-review-count">0 个词</b><span>建议在晚上 8 点前完成</span></div>
+              </div>
+              <p class="panel-desc soft">记忆不是一次完成的。每一次回来，都会让词更牢一点。</p>
+            </article>
+            <article class="panel method-note">
+              <p class="eyebrow">HOW IT WORKS</p>
+              <h2>为什么这样安排？</h2>
+              <p>词岸使用简化的间隔重复：新词在 1、3、7、15、30 天后再次出现；忘记的词优先回到队列。你只需要每天来，剩下的交给节奏。</p>
+              <button class="link-btn" type="button" id="open-method">了解复习算法 <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-report" data-view="report" aria-labelledby="report-heading" hidden>
+          <div class="page-intro compact">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>YOUR LOG BOOK</p>
+              <h1 id="report-heading">学习报告</h1>
+              <p class="intro-sub">看见每一小步，才走得到很远的地方。</p>
+            </div>
+            <div class="report-period"><svg class="icon"><use href="#i-calendar"></use></svg><span>累计学习</span><strong id="report-days">0 天</strong></div>
+          </div>
+
+          <div class="report-stats">
+            <article><span>已学单词</span><strong id="report-learned">0</strong><small>/ 3,000</small></article>
+            <article><span>已掌握</span><strong id="report-mastered">0</strong><small>个词</small></article>
+            <article><span>复习正确率</span><strong id="report-accuracy">—</strong><small>累计</small></article>
+            <article><span>连续学习</span><strong id="report-streak">0</strong><small>天</small></article>
+          </div>
+
+          <div class="report-grid">
+            <article class="panel heatmap-panel">
+              <div class="panel-head">
+                <div><p class="eyebrow">CONSISTENCY</p><h2>学习足迹</h2></div>
+                <div class="heatmap-legend"><span>少</span><i></i><i></i><i></i><i></i><span>多</span></div>
+              </div>
+              <div class="heatmap-scroll"><div class="heatmap" id="heatmap"></div></div>
+              <div class="heatmap-months" id="heatmap-months"></div>
+            </article>
+            <article class="panel mastery-panel">
+              <div class="panel-head">
+                <div><p class="eyebrow">MASTERY</p><h2>三层词力</h2></div>
+                <span class="panel-meta" id="mastery-overall">0%</span>
+              </div>
+              <div class="mastery-list" id="mastery-list"></div>
+              <div class="mastery-foot"><span>掌握度按复习间隔与正确率估算</span><button class="text-btn" type="button" data-route="training">继续训练 <svg class="icon"><use href="#i-arrow-right"></use></svg></button></div>
+            </article>
+          </div>
+
+          <div class="report-grid lower-report">
+            <article class="panel trend-panel">
+              <div class="panel-head">
+                <div><p class="eyebrow">RECENT RHYTHM</p><h2>近七天节奏</h2></div>
+                <span class="panel-meta" id="report-week-total">0 词</span>
+              </div>
+              <div class="trend-chart" id="trend-chart"></div>
+            </article>
+            <article class="panel weak-panel">
+              <div class="panel-head">
+                <div><p class="eyebrow">NEEDS ANOTHER LOOK</p><h2>回炉清单</h2></div>
+                <span class="panel-meta" id="weak-total">0 个</span>
+              </div>
+              <div class="weak-list" id="weak-list">
+                <p class="empty-copy">还没有反复忘记的词。<br>开始学习后，这里会自动收集。</p>
+              </div>
+              <button class="btn btn-outline btn-full" type="button" id="open-weak">回炉这些词</button>
+            </article>
+          </div>
+
+          <div class="quote-banner">
+            <span class="quote-mark">“</span>
+            <p>词汇不是背完的，是<strong>一遍一遍遇见</strong>的。</p>
+            <span class="quote-note">— 词岸学习手记</span>
+          </div>
+        </section>
+
+        <section class="view" id="view-settings" data-view="settings" aria-labelledby="settings-heading" hidden>
+          <div class="page-intro compact">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>YOUR WORKBENCH</p>
+              <h1 id="settings-heading">设置</h1>
+              <p class="intro-sub">把节奏调成适合你的样子。所有偏好只保存在当前浏览器。</p>
+            </div>
+          </div>
+
+          <div class="settings-layout">
+            <div class="settings-main">
+              <article class="panel settings-panel">
+                <div class="settings-head"><span class="settings-icon"><svg class="icon"><use href="#i-target"></use></svg></span><div><h2>学习计划</h2><p>每天投入一点点，直到考试那天。</p></div></div>
+                <div class="field-grid">
+                  <label class="field">
+                    <span>目标考试日期</span>
+                    <input type="date" id="setting-target-date">
+                    <small>2028 年考试时间尚未公布，可随时修改。</small>
+                  </label>
+                  <label class="field">
+                    <span>每日新词目标</span>
+                    <select id="setting-daily-new">
+                      <option value="6">6 个 · 轻量</option>
+                      <option value="8">8 个 · 平稳</option>
+                      <option value="12" selected>12 个 · 推荐</option>
+                      <option value="20">20 个 · 加速</option>
+                      <option value="30">30 个 · 冲刺</option>
+                    </select>
+                    <small id="pace-note">12 个/天，约 250 天走完 3,000 词。</small>
+                  </label>
+                  <label class="field">
+                    <span>学习基础</span>
+                    <select id="setting-level">
+                      <option value="zero">零基础 · 从最常用词开始</option>
+                      <option value="basic">有一点基础 · 快速过词</option>
+                      <option value="review">复习冲刺 · 优先薄弱词</option>
+                    </select>
+                    <small>用于调整训练场排序，不改变官方词表。</small>
+                  </label>
+                  <label class="field">
+                    <span>主题</span>
+                    <select id="setting-theme">
+                      <option value="system">跟随系统</option>
+                      <option value="light">海岸白昼</option>
+                      <option value="dark">灯塔夜色</option>
+                    </select>
+                    <small>也可以在右上角随时切换。</small>
+                  </label>
+                </div>
+                <div class="settings-actions"><button class="btn btn-ink" type="button" id="save-settings">保存设置</button><span class="saved-note" id="settings-saved" hidden>已保存</span></div>
+              </article>
+
+              <article class="panel settings-panel" id="security-section">
+                <div class="settings-head"><span class="settings-icon shield-icon"><svg class="icon"><use href="#i-shield"></use></svg></span><div><h2>本地护盾</h2><p>应用层安全防护 · 不上传任何学习数据</p></div><span class="status-pill is-ok" id="security-status-pill">运行中</span></div>
+                <div class="security-summary" id="security-summary">
+                  <div class="security-radar"><div class="radar-ring"></div><div class="radar-ring radar-ring-2"></div><div class="radar-sweep"></div><div class="radar-core"><svg class="icon"><use href="#i-shield"></use></svg></div></div>
+                  <div class="security-copy"><strong>你的数据没有离开这台设备。</strong><p>词岸没有服务器、没有账号、没有统计代码，也不发起任何外部网络请求。学习记录只写入浏览器本地存储。</p><span class="security-tag"><i></i>本地优先 / Local-first</span></div>
+                </div>
+                <div class="check-list" id="security-checks">
+                  <div class="check-item"><span class="check-icon"><svg class="icon"><use href="#i-lock"></use></svg></span><div><b>严格内容安全策略</b><small>禁止内联脚本、外部脚本、外部连接与嵌入页面。</small></div><span class="check-state" data-check="csp">检查中</span></div>
+                  <div class="check-item"><span class="check-icon"><svg class="icon"><use href="#i-database"></use></svg></span><div><b>词库完整性</b><small>校验 3,000 词数据指纹，防止文件被替换或损坏。</small></div><span class="check-state" data-check="data">检查中</span></div>
+                  <div class="check-item"><span class="check-icon"><svg class="icon"><use href="#i-download"></use></svg></span><div><b>安全备份与导入</b><small>仅接受结构合法的 JSON，自动过滤异常字段。</small></div><span class="check-state" data-check="storage">检查中</span></div>
+                  <div class="check-item"><span class="check-icon"><svg class="icon"><use href="#i-eye"></use></svg></span><div><b>外部请求监控</b><small>页面运行期间检查是否出现非同源资源。</small></div><span class="check-state" data-check="network">检查中</span></div>
+                </div>
+                <div class="security-disclaimer"><svg class="icon"><use href="#i-alert"></use></svg><p><b>说明：</b>这是 Web 应用层防护，不是操作系统防火墙或杀毒软件，不能查杀设备中的病毒木马。请保持 Windows Defender 与系统更新开启；不要运行来源不明的文件。本地启动器只绑定 127.0.0.1，不向局域网暴露；公网托管版的网络层防护由托管平台负责。</p></div>
+                <div class="security-actions"><button class="btn btn-dark-outline" type="button" id="run-security-check"><svg class="icon"><use href="#i-shield"></use></svg>重新检查</button><span class="check-timestamp" id="security-time"></span></div>
+              </article>
+
+              <article class="panel settings-panel">
+                <div class="settings-head"><span class="settings-icon"><svg class="icon"><use href="#i-database"></use></svg></span><div><h2>数据管理</h2><p>备份、恢复，或重新开始。</p></div></div>
+                <div class="data-actions">
+                  <button class="data-action" type="button" id="export-data"><span class="data-icon"><svg class="icon"><use href="#i-download"></use></svg></span><span><b>导出学习备份</b><small>下载一个含校验指纹的 JSON 文件</small></span><svg class="icon chevron"><use href="#i-arrow-right"></use></svg></button>
+                  <button class="data-action" type="button" id="import-data"><span class="data-icon"><svg class="icon"><use href="#i-upload"></use></svg></span><span><b>导入学习备份</b><small>仅接受词岸生成的合法备份</small></span><svg class="icon chevron"><use href="#i-arrow-right"></use></svg></button>
+                  <input type="file" id="import-file" accept=".json,application/json" hidden>
+                  <button class="data-action danger" type="button" id="reset-data"><span class="data-icon"><svg class="icon"><use href="#i-trash"></use></svg></span><span><b>清空学习记录</b><small>删除本地进度，词库本身不受影响</small></span><svg class="icon chevron"><use href="#i-arrow-right"></use></svg></button>
+                </div>
+                <p class="storage-note" id="storage-note">本地存储使用情况：计算中…</p>
+              </article>
+            </div>
+
+            <aside class="settings-aside">
+              <article class="panel source-card">
+                <p class="eyebrow">DATA SOURCE</p>
+                <h3>这份词表从哪里来？</h3>
+                <p>山东省 2026 年专升本英语考试要求明确：词汇依据《高等职业教育专科英语课程标准（2021 年版）》所附词汇表。本工作台逐条提取了该表 3,000 个词，并用开放词典数据补充音标、释义与例句。</p>
+                <div class="source-stats"><span><b>3,000</b>词条</span><span><b>2,100</b>入门</span><span><b>500</b>核心</span><span><b>400</b>拓展</span></div>
+                <a class="outbound-link" href="https://www.sdzk.cn/NewsInfo.aspx?NewsID=7081" target="_blank" rel="noopener noreferrer">山东省教育招生考试院公告 <svg class="icon"><use href="#i-arrow-right"></use></svg></a>
+                <a class="outbound-link" href="http://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/t20210409_525482.html" target="_blank" rel="noopener noreferrer">教育部课程标准原文 <svg class="icon"><use href="#i-arrow-right"></use></svg></a>
+                <p class="source-warning">2028 年考试要求尚未发布。若官方更新，以最新文件为准。本工具是学习辅助，不替代官方教材。</p>
+              </article>
+              <article class="panel about-card">
+                <span class="about-mark">岸</span>
+                <h3>词岸 v1.0</h3>
+                <p>为 2028 山东专升本，做一张安静、可靠的书桌。</p>
+                <div class="about-meta"><span>离线可用</span><span>无需登录</span><span>数据本机</span></div>
+                <button class="link-btn" type="button" id="open-about">关于词岸 <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+              </article>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-security" data-view="security" aria-labelledby="security-heading" hidden>
+          <div class="page-intro compact">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span>LOCAL SHIELD</p>
+              <h1 id="security-heading">本地护盾</h1>
+              <p class="intro-sub">把“安全”做成看得见的习惯：少联网、少权限、可校验、可备份。</p>
+            </div>
+            <span class="shield-seal"><svg class="icon"><use href="#i-shield"></use></svg><b>ACTIVE</b></span>
+          </div>
+          <div class="security-page">
+            <article class="panel security-hero">
+              <div class="security-hero-copy"><span class="status-pill is-ok">运行中</span><h2>学习数据，不出本机。</h2><p>词岸没有账号系统、没有云端同步、没有第三方统计。断网后依然可以完整学习。</p><div class="security-facts"><span><svg class="icon"><use href="#i-lock"></use></svg>零外部请求</span><span><svg class="icon"><use href="#i-database"></use></svg>本地存储</span><span><svg class="icon"><use href="#i-shield"></use></svg>严格 CSP</span></div></div>
+              <div class="security-visual"><div class="shield-orbit"><span></span><span></span><span></span><svg class="icon"><use href="#i-shield"></use></svg></div></div>
+            </article>
+            <div class="security-page-grid">
+              <article class="panel"><div class="panel-head"><div><p class="eyebrow">BOUNDARIES</p><h2>安全边界</h2></div></div><div class="boundary-list"><p><b>能做</b><span>阻断脚本注入、外部连接、恶意页面嵌入；校验导入文件结构；检测词库损坏。</span></p><p><b>不能做</b><span>替代 Windows Defender、杀毒软件或系统防火墙；查杀 U 盘、下载文件或系统中的病毒木马。</span></p><p><b>建议</b><span>从本工作台目录启动；不要用未知来源的浏览器扩展打开；定期导出备份。</span></p></div></article>
+              <article class="panel"><div class="panel-head"><div><p class="eyebrow">CHECKLIST</p><h2>四项检查</h2></div><button class="text-btn" type="button" id="security-recheck">重新检查 <svg class="icon"><use href="#i-refresh"></use></svg></button></div><div class="security-detail-list" id="security-detail-list"></div><p class="security-time" id="security-page-time">—</p></article>
+            </div>
+            <article class="panel boundary-cta"><div><h2>更稳妥的使用方式</h2><p>优先通过本地启动器打开工作台：它会把服务绑定到 127.0.0.1，并发送安全响应头。公网版本通过 HTTPS 静态托管访问，网络层防护和可用性由托管平台负责；不要把它部署到未加固的公网服务器。</p></div><button class="btn btn-ink" type="button" data-route="settings">回到设置 <svg class="icon"><use href="#i-arrow-right"></use></svg></button></article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="移动端主导航">
+    <button class="mobile-nav-item is-active" type="button" data-route="today"><svg class="icon"><use href="#i-home"></use></svg><span>今日</span></button>
+    <button class="mobile-nav-item" type="button" data-route="words"><svg class="icon"><use href="#i-book"></use></svg><span>词库</span></button>
+    <button class="mobile-nav-center" type="button" id="mobile-study" aria-label="开始今日学习"><span><svg class="icon"><use href="#i-spark"></use></svg></span><small>学习</small></button>
+    <button class="mobile-nav-item" type="button" data-route="training"><svg class="icon"><use href="#i-target"></use></svg><span>训练</span><i class="mobile-due-dot" id="mobile-due-dot" hidden></i></button>
+    <button class="mobile-nav-item" type="button" data-route="report"><svg class="icon"><use href="#i-chart"></use></svg><span>报告</span></button>
+  </nav>
+
+  <div class="overlay-root" id="overlay-root"></div>
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+
+  <noscript><div class="noscript">词岸需要启用 JavaScript 才能记录你的学习进度。请启用后刷新页面。</div></noscript>
+</body>
+</html>

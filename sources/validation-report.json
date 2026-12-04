@@ -1,0 +1,184 @@
+{
+  "ok": true,
+  "checkedAt": "2026-12-04T20:13:14",
+  "summary": {
+    "words": 3000,
+    "stages": {
+      "entry": 2100,
+      "extend": 400,
+      "core": 500
+    },
+    "senses": 3887,
+    "examples": 2752,
+    "exampleCoverage": 0.9173,
+    "phrases": 2249,
+    "phonetics": 3000,
+    "integrity": "1c0a2573bffecdba29437c9c6d4e3170d6a0428eabf067159204781c95e972cc"
+  },
+  "checks": [
+    {
+      "name": "词条总数",
+      "ok": true,
+      "detail": "3000 words / meta 3000",
+      "hard": true
+    },
+    {
+      "name": "官方三层数量",
+      "ok": true,
+      "detail": "{\"entry\": 2100, \"extend\": 400, \"core\": 500}",
+      "hard": true
+    },
+    {
+      "name": "官方来源三层标记",
+      "ok": true,
+      "detail": "{\"\": 2100, \"*\": 500, \"**\": 400}",
+      "hard": true
+    },
+    {
+      "name": "词条 ID 连续且唯一",
+      "ok": true,
+      "detail": "3000 unique IDs",
+      "hard": true
+    },
+    {
+      "name": "官方顺序完整",
+      "ok": true,
+      "detail": "[1, 2]…[2999, 3000]",
+      "hard": true
+    },
+    {
+      "name": "与 3,000 官方词表逐条对应",
+      "ok": true,
+      "detail": "official 3000 / data 3000 / overlap 3000",
+      "hard": true
+    },
+    {
+      "name": "全部词条有中文释义",
+      "ok": true,
+      "detail": "missing=0 bad=0",
+      "hard": true
+    },
+    {
+      "name": "全部词条有音标",
+      "ok": true,
+      "detail": "missing=0 bad=0",
+      "hard": true
+    },
+    {
+      "name": "全部词条有合法短语",
+      "ok": true,
+      "detail": "bad=0",
+      "hard": true
+    },
+    {
+      "name": "例句覆盖率 ≥ 85%",
+      "ok": true,
+      "detail": "91.7% (248 missing, 0 bad)",
+      "hard": false
+    },
+    {
+      "name": "数据 SHA-256 指纹",
+      "ok": true,
+      "detail": "1c0a2573bffecdba… / meta 1c0a2573bffecdba…",
+      "hard": true
+    },
+    {
+      "name": "词库内容无可执行/外链载荷",
+      "ok": true,
+      "detail": "unsafe=0",
+      "hard": true
+    },
+    {
+      "name": "词库体积 < 4 MB",
+      "ok": true,
+      "detail": "1.49 MB",
+      "hard": true
+    },
+    {
+      "name": "严格 CSP 指令完整",
+      "ok": true,
+      "detail": "missing=[]",
+      "hard": true
+    },
+    {
+      "name": "页面无内联事件处理器",
+      "ok": true,
+      "detail": "found=0",
+      "hard": true
+    },
+    {
+      "name": "页面无内联脚本",
+      "ok": true,
+      "detail": "found=0",
+      "hard": true
+    },
+    {
+      "name": "页面无外部运行资源",
+      "ok": true,
+      "detail": "external_assets=[]",
+      "hard": true
+    },
+    {
+      "name": "所有脚本文件存在",
+      "ok": true,
+      "detail": "missing=[]",
+      "hard": true
+    },
+    {
+      "name": "页面语言与移动视口",
+      "ok": true,
+      "detail": "zh-CN / device-width",
+      "hard": true
+    },
+    {
+      "name": "动态渲染不使用 innerHTML",
+      "ok": true,
+      "detail": "app.js textContent-first",
+      "hard": true
+    },
+    {
+      "name": "无动态代码执行",
+      "ok": true,
+      "detail": "no eval / Function",
+      "hard": true
+    },
+    {
+      "name": "样式无外部字体或图片",
+      "ok": true,
+      "detail": "local-only CSS assets",
+      "hard": true
+    },
+    {
+      "name": "PWA manifest 完整",
+      "ok": true,
+      "detail": "词岸",
+      "hard": true
+    },
+    {
+      "name": "PWA 图标存在",
+      "ok": true,
+      "detail": "missing=[]",
+      "hard": true
+    },
+    {
+      "name": "服务器仅绑定回环地址",
+      "ok": true,
+      "detail": "127.0.0.1 only",
+      "hard": true
+    },
+    {
+      "name": "导入不信任任意 JSON",
+      "ok": true,
+      "detail": "schema + checksum path present",
+      "hard": true
+    },
+    {
+      "name": "数据来源文档存在",
+      "ok": true,
+      "detail": "README + DATA_SOURCES.md",
+      "hard": true
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}
